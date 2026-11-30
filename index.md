@@ -5,7 +5,7 @@ title: FindElly Privacy Policy
 
 # プライバシーポリシー / Privacy Policy
 
-**最終更新：2026年4月15日 / Last Updated: April 15, 2026**
+**最終更新：2026年11月30日 / Last Updated: November 30, 2026**
 
 ---
 
