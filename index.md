@@ -27,8 +27,6 @@ title: FindElly Privacy Policy
 
 Mixpanel のプライバシーポリシー：[https://mixpanel.com/legal/privacy-policy/](https://mixpanel.com/legal/privacy-policy/)
 
-アナリティクスはいつでも無効にできます（第5節参照）。
-
 #### 2.3 アプリ内課金（Apple IAP）
 
 月額プラン・年額プランの購入手続きは、すべて Apple App Store によって処理されます。クレジットカード番号などの支払い情報は本アプリに送信されることはなく、Apple が保管・管理します。本アプリは Apple から発行された購入レシートを検証することで、サブスクリプションの有効性を確認します。
@@ -56,19 +54,15 @@ Apple のプライバシーポリシー：[https://www.apple.com/jp/legal/privac
 - **Apple Inc.**：IAP 購入検証（第2.3節参照）
 - **法令に基づく場合**：法律または行政機関の要請がある場合
 
-### 5. アナリティクスの無効化（オプトアウト）
-
-アプリ内の「設定」画面から分析の送信を無効にできます。無効にした場合、Mixpanel へのデータ送信は停止されます。この設定は端末内のみに保存されます。
-
-### 6. 子どものプライバシー
+### 5. 子どものプライバシー
 
 本アプリは、13歳未満の方から意図的に個人情報を収集することはありません。万一、13歳未満の方の個人情報が収集されていることが判明した場合は、速やかに削除いたします。
 
-### 7. プライバシーポリシーの変更
+### 6. プライバシーポリシーの変更
 
 本ポリシーは予告なく変更される場合があります。重要な変更があった場合は、アプリ内のお知らせ機能を通じてお知らせします。変更後も本アプリを引き続きご利用いただいた場合、変更後のポリシーに同意いただいたものとみなします。
 
-### 8. お問い合わせ
+### 7. お問い合わせ
 
 プライバシーに関するご質問・ご要望は、以下のメールアドレスまでお問い合わせください。
 
@@ -93,8 +87,6 @@ Game progress, subscription status, and read announcement records are stored loc
 To improve the App and investigate issues, gameplay information such as which levels were played, time taken to complete them, and number of mistakes made may be sent to Mixpanel, Inc. (USA). The Mixpanel SDK also automatically collects technical information such as device model, OS version, and app version. No directly identifying information (name, email address, etc.) is collected.
 
 Mixpanel Privacy Policy: [https://mixpanel.com/legal/privacy-policy/](https://mixpanel.com/legal/privacy-policy/)
-
-You can disable analytics at any time (see Section 5).
 
 #### 2.3 In-App Purchases (Apple IAP)
 
@@ -123,19 +115,15 @@ We do not sell or share collected information with third parties, except in the 
 - **Apple Inc.**: IAP purchase verification (see Section 2.3)
 - **As required by law**: When requested by legal or government authorities
 
-### 5. Opting Out of Analytics
-
-You can disable analytics in the App's Settings screen. When disabled, no data will be sent to Mixpanel. This setting is saved locally on your device only.
-
-### 6. Children's Privacy
+### 5. Children's Privacy
 
 This App does not knowingly collect personal information from children under the age of 13. If we become aware that such information has been inadvertently collected, we will promptly delete it.
 
-### 7. Changes to This Policy
+### 6. Changes to This Policy
 
 This Policy may be updated without prior notice. When significant changes are made, we will notify you through the App's announcement feature. Continued use of the App after changes constitutes acceptance of the updated Policy.
 
-### 8. Contact Us
+### 7. Contact Us
 
 For any questions or requests regarding this Privacy Policy, please contact us at:
 
