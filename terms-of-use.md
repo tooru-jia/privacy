@@ -43,7 +43,7 @@ title: FindElly 利用規約 / Terms of Use
 
 3.3 サブスクリプションの有効状態は Apple およびサブスクリプション管理サービス（RevenueCat）を通じて同期され、後述の「購入を復元」機能により同一 Apple ID の別端末へ引き継ぐことができますが、**ゲームの進行状況やヒント残数は引き継がれません。**
 
-3.4 ステージデータの取得にあたり、本アプリはリクエスト時に端末識別子（`X-Device-Id`）を送信します。取り扱いの詳細は[プライバシーポリシー](privacy-policy.html)をご確認ください。
+3.4 ステージデータの取得にあたり、本アプリはリクエスト時に端末識別子（`X-Device-Id`）を送信します。取り扱いの詳細は[プライバシーポリシー](https://tooru-jia.github.io/privacy/)をご確認ください。
 
 ### 4. サブスクリプション（自動更新課金）
 
@@ -177,7 +177,7 @@ These Terms apply in conjunction with Apple Inc.'s Licensed Application End User
 
 3.3 Your active subscription status is synced via Apple and our subscription management provider (RevenueCat) and can be restored on a new device using the "Restore Purchases" feature below; however, **game progress and hint balances will not be restored.**
 
-3.4 When fetching level data, the App sends a device identifier (`X-Device-Id`) with the request. Please see our [Privacy Policy](privacy-policy.html) for details on how this data is handled.
+3.4 When fetching level data, the App sends a device identifier (`X-Device-Id`) with the request. Please see our [Privacy Policy](https://tooru-jia.github.io/privacy/) for details on how this data is handled.
 
 ### 4. Auto-Renewing Subscriptions
 
