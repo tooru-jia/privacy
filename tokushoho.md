@@ -69,7 +69,7 @@ App Store の商品ページに記載された対応 OS バージョンおよび
 ### 9. その他
 
 - 本アプリの利用条件については、[利用規約](terms-of-use.html)をご確認ください。
-- 個人情報の取り扱いについては、[https://tooru-jia.github.io/privacy/](https://tooru-jia.github.io/privacy/)をご確認ください。
+- 個人情報の取り扱いについては、[プライバシーポリシー](https://tooru-jia.github.io/privacy/)(https://tooru-jia.github.io/privacy/)をご確認ください。
 
 ---
 
@@ -133,7 +133,7 @@ Please refer to the system requirements (supported iOS versions and devices) lis
 ### 9. Other
 
 - Please refer to the [Terms of Use](terms-of-use.html) for conditions governing your use of the App.
-- Please refer to the [https://tooru-jia.github.io/privacy/](https://tooru-jia.github.io/privacy/) for details on how information is handled.
+- Please refer to the [Private Policy/](https://tooru-jia.github.io/privacy/) for details on how information is handled.
 
 ---
 
