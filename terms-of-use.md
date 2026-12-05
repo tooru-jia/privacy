@@ -1,6 +1,6 @@
 ---
 layout: default
-title: FindElly 利用規約 / Terms of Use
+title: FindEddy 利用規約 / Terms of Use
 ---
 
 # 利用規約 / Terms of Use
@@ -11,7 +11,7 @@ title: FindElly 利用規約 / Terms of Use
 
 ## 日本語版
 
-本利用規約（以下「本規約」）は、アプリ「FindElly」（以下「本アプリ」）の開発者である **Toru**（以下「当方」）と、本アプリをダウンロード、インストールまたは利用するお客様（以下「ユーザー」）との間の利用条件を定めるものです。
+本利用規約（以下「本規約」）は、アプリ「FindEddy」（以下「本アプリ」）の開発者である **Toru**（以下「当方」）と、本アプリをダウンロード、インストールまたは利用するお客様（以下「ユーザー」）との間の利用条件を定めるものです。
 
 **本アプリをダウンロード、インストールまたは利用することにより、ユーザーは本規約のすべてに同意したものとみなされます。** 本規約に同意いただけない場合は、本アプリを利用せず、端末から削除してください。
 
@@ -56,7 +56,7 @@ title: FindElly 利用規約 / Terms of Use
 
 4.2 **自動更新**：サブスクリプションは各請求期間の終了時に自動的に更新・課金されます。Apple による更新課金は現在の期間終了の **24時間前** までに行われます。更新を希望されない場合は、**現在の請求期間が終了する24時間以上前**に自動更新をオフにしてください。
 
-4.3 **解約方法**：iOS の「設定」＞ 画面上部の Apple ID ＞「サブスクリプション」＞「FindElly」を選択し、自動更新をオフまたはサブスクリプションをキャンセルしてください。**アプリを削除しただけでは解約されず、課金が継続されます。**
+4.3 **解約方法**：iOS の「設定」＞ 画面上部の Apple ID ＞「サブスクリプション」＞「FindEddy」を選択し、自動更新をオフまたはサブスクリプションをキャンセルしてください。**アプリを削除しただけでは解約されず、課金が継続されます。**
 
 4.4 現在の請求期間の途中で解約された場合でも、当該期間の終了までは会員特典をご利用いただけます。日割り等による返金は行われません。
 
@@ -100,7 +100,7 @@ title: FindElly 利用規約 / Terms of Use
 
 8.2 ステージデータは本アプリ内での通常のプレイ目的にのみ利用でき、単独で抽出・転載・他の製品やサービスへ流用することを禁じます。
 
-8.3 「FindElly」の名称および関連ロゴ等の権利は当方に帰属し、事前の書面による許可なく商業目的または混同を招く態様で使用することはできません。
+8.3 「FindEddy」の名称および関連ロゴ等の権利は当方に帰属し、事前の書面による許可なく商業目的または混同を招く態様で使用することはできません。
 
 ### 9. サービスの変更・中断・終了
 
@@ -145,7 +145,7 @@ title: FindElly 利用規約 / Terms of Use
 
 ## English Version
 
-These Terms of Use ("Terms") constitute a binding agreement between **Toru** ("we," "us," or "our"), the developer of the application "FindElly" ("the App"), and you ("you" or "User") regarding your download, installation, and use of the App.
+These Terms of Use ("Terms") constitute a binding agreement between **Toru** ("we," "us," or "our"), the developer of the application "FindEddy" ("the App"), and you ("you" or "User") regarding your download, installation, and use of the App.
 
 **By downloading, installing, or using the App, you acknowledge that you have read, understood, and agree to be bound by these Terms.** If you do not agree to any part of these Terms, please do not use the App and delete it from your device.
 
@@ -190,7 +190,7 @@ These Terms apply in conjunction with Apple Inc.'s Licensed Application End User
 
 4.2 **Auto-Renewal**: Subscriptions automatically renew and are billed at the end of each billing cycle. Apple charges renewal fees within **24 hours** prior to the end of the current period. If you do not wish to renew, **you must turn off auto-renewal at least 24 hours before the end of the current billing period.**
 
-4.3 **How to Cancel**: Open iOS **Settings** > tap your **Apple ID** at the top > **Subscriptions** > select **FindElly** > turn off auto-renewal or cancel the subscription. **Deleting the App alone will not cancel your subscription, and billing will continue.**
+4.3 **How to Cancel**: Open iOS **Settings** > tap your **Apple ID** at the top > **Subscriptions** > select **FindEddy** > turn off auto-renewal or cancel the subscription. **Deleting the App alone will not cancel your subscription, and billing will continue.**
 
 4.4 If you cancel before the end of a paid billing cycle, you will retain access to subscriber benefits until the end of that cycle. No prorated refunds are provided for unused days.
 
@@ -234,7 +234,7 @@ If you violate any of the above, we reserve the right to suspend or terminate yo
 
 8.2 Level data may be used solely for normal gameplay within the App and may not be extracted, republished, or used in other products or services.
 
-8.3 The "FindElly" name and associated logos belong to us and may not be used for any commercial purpose or in any manner likely to cause confusion without our prior written permission.
+8.3 The "FindEddy" name and associated logos belong to us and may not be used for any commercial purpose or in any manner likely to cause confusion without our prior written permission.
 
 ### 9. Modification, Suspension, and Termination of Service
 
@@ -277,4 +277,4 @@ If you have any questions about these Terms, please contact us at:
 
 ---
 
-*FindElly — developed by Toru*
+*FindEddy — developed by Toru*
