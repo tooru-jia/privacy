@@ -1,6 +1,6 @@
 ---
 layout: default
-title: FindElly Privacy Policy
+title: FindEddy Privacy Policy
 ---
 
 # プライバシーポリシー / Privacy Policy
@@ -13,7 +13,7 @@ title: FindElly Privacy Policy
 
 ### 1. はじめに
 
-本プライバシーポリシーは、アプリ「FindElly」（以下「本アプリ」）における情報の収集・利用・保護について説明するものです。本アプリをご利用いただくことで、本ポリシーに同意いただいたものとみなします。
+本プライバシーポリシーは、アプリ「FindEddy」（以下「本アプリ」）における情報の収集・利用・保護について説明するものです。本アプリをご利用いただくことで、本ポリシーに同意いただいたものとみなします。
 
 ### 2. 収集する情報
 
@@ -78,7 +78,7 @@ Cloudflare のプライバシーポリシー：[https://www.cloudflare.com/priva
 
 ### 1. Introduction
 
-This Privacy Policy describes how the app "FindElly" ("the App") collects, uses, and protects your information. By using the App, you agree to this Policy.
+This Privacy Policy describes how the app "FindEddy" ("the App") collects, uses, and protects your information. By using the App, you agree to this Policy.
 
 ### 2. Information We Collect
 
@@ -139,4 +139,4 @@ For any questions or requests regarding this Privacy Policy, please contact us a
 
 ---
 
-*FindElly — developed by an independent developer*
+*FindEddy — developed by an independent developer*
