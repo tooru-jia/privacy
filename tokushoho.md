@@ -1,6 +1,6 @@
 ---
 layout: default
-title: FindElly 特定商取引法に基づく表記 / Specified Commercial Transactions Act
+title: FindEddy 特定商取引法に基づく表記 / Specified Commercial Transactions Act
 ---
 
 # 特定商取引法に基づく表記 / Specified Commercial Transactions Act
@@ -52,7 +52,7 @@ title: FindElly 特定商取引法に基づく表記 / Specified Commercial Tran
 ### 6. サブスクリプションの自動更新および解約方法
 
 - サブスクリプションは、現在の請求期間が終了する **24時間以上前** に自動更新をオフにしない限り、同じ期間・同じ料金（キャンペーン価格終了後は通常価格）で自動的に更新されます。
-- **解約方法**：iOS の「設定」＞ 画面上部の Apple ID ＞「サブスクリプション」＞「FindElly」を選択 ＞「サブスクリプションをキャンセル」から手続きを行ってください。
+- **解約方法**：iOS の「設定」＞ 画面上部の Apple ID ＞「サブスクリプション」＞「FindEddy」を選択 ＞「サブスクリプションをキャンセル」から手続きを行ってください。
 - アプリを端末から削除（アンインストール）しただけでは、サブスクリプションは解約されません。
 - 請求期間の途中で解約された場合でも、現在の請求期間が終了するまでは会員特典をご利用いただけます。
 
@@ -116,7 +116,7 @@ Digital content and subscription benefits are made available in the App immediat
 ### 6. Subscription Renewal and Cancellation
 
 - Subscriptions automatically renew at the end of each billing cycle unless auto-renewal is turned off at least **24 hours** before the end of the current period.
-- **How to Cancel**: Go to iOS **Settings** > tap your **Apple ID** at the top > **Subscriptions** > select **FindElly** > tap **Cancel Subscription**.
+- **How to Cancel**: Go to iOS **Settings** > tap your **Apple ID** at the top > **Subscriptions** > select **FindEddy** > tap **Cancel Subscription**.
 - Simply deleting (uninstalling) the App does not cancel your subscription.
 - If you cancel before the end of a billing cycle, you will continue to have access to subscriber benefits until the end of that cycle.
 
@@ -137,4 +137,4 @@ Please refer to the system requirements (supported iOS versions and devices) lis
 
 ---
 
-*FindElly — developed by Toru*
+*FindEddy — developed by Toru*
